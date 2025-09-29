@@ -5,17 +5,10 @@ __metadata:
   version: 6
   cacheKey: 8
 
-"@aws-cdk/asset-awscli-v1@npm:^2.2.208":
-  version: 2.2.213
-  resolution: "@aws-cdk/asset-awscli-v1@npm:2.2.213"
-  checksum: a79d797e7114934f3c064d38303c6df53bf0a220451ad582de49c2d403697a18ca75a1441308cd0154095d41a268fd27c4bc2869c40015dee9854131f39c4c6b
-  languageName: node
-  linkType: hard
-
-"@aws-cdk/asset-kubectl-v20@npm:^2.1.3":
-  version: 2.1.3
-  resolution: "@aws-cdk/asset-kubectl-v20@npm:2.1.3"
-  checksum: 3eb0c3144e13b72585b25cd8df97a161fd83a2dab4a286c07462f4ed9c200849da884ae6281762b384eeb3a461f9ac4f105b8508d527dc8ff963abc12e0f597a
+"@aws-cdk/asset-awscli-v1@npm:2.2.242":
+  version: 2.2.242
+  resolution: "@aws-cdk/asset-awscli-v1@npm:2.2.242"
+  checksum: 302e5c6d1678ad48d7f6a582b5c66937558dfcfc06a6eb56081e42f2dc7631e75698f93a6a85b0a250fca806775e3d1df6361c6673dd265dcf5c7925e50cdd33
   languageName: node
   linkType: hard
 
@@ -26,13 +19,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@aws-cdk/cloud-assembly-schema@npm:^38.0.1":
-  version: 38.0.1
-  resolution: "@aws-cdk/cloud-assembly-schema@npm:38.0.1"
+"@aws-cdk/cloud-assembly-schema@npm:^48.6.0":
+  version: 48.11.0
+  resolution: "@aws-cdk/cloud-assembly-schema@npm:48.11.0"
   dependencies:
-    jsonschema: ^1.4.1
-    semver: ^7.6.3
-  checksum: 3dc79baac9b0d81201b39f379e7d062cef532f22deb6d57811cd285ddea53d8d36c382476c758abea5cf165f8fd6dd668470052c6a645df350b7a795d04d0d80
+    jsonschema: ~1.4.1
+    semver: ^7.7.2
+  checksum: 54a5bfa512bd87688487fcaa4b2e72758b7171297d1c607a39dad75113c200ff6ec15b43dc3777e7cbc092c044cd80b8bea103caf40a408f658606c1246bb720
   languageName: node
   linkType: hard
 
@@ -1281,10 +1274,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/aws-lambda@npm:^8.10.146":
-  version: 8.10.146
-  resolution: "@types/aws-lambda@npm:8.10.146"
-  checksum: bc200f22c2914b9a81e7e52343ed6c0e829bed1af63a530d190ba6b65370656381763db10aebf8c4fba66d6e1b69fe1bd2b008fa58652b2ddf8c3edfbe1fa194
+"@types/aws-lambda@npm:^8.10.152":
+  version: 8.10.152
+  resolution: "@types/aws-lambda@npm:8.10.152"
+  checksum: b74f705a54abc9a60600ddbbc669e137f6b7a4071e510d73d73c850e9b5583efe3da84ef2c08bf3106ceab6c45533d78ca43ea4e0f86d8671cf16267e927ce1e
   languageName: node
   linkType: hard
 
@@ -1400,34 +1393,33 @@ __metadata:
   languageName: node
   linkType: hard
 
-"aws-cdk-lib@npm:^2.172.0":
-  version: 2.172.0
-  resolution: "aws-cdk-lib@npm:2.172.0"
+"aws-cdk-lib@npm:^2.218.0":
+  version: 2.218.0
+  resolution: "aws-cdk-lib@npm:2.218.0"
   dependencies:
-    "@aws-cdk/asset-awscli-v1": ^2.2.208
-    "@aws-cdk/asset-kubectl-v20": ^2.1.3
+    "@aws-cdk/asset-awscli-v1": 2.2.242
     "@aws-cdk/asset-node-proxy-agent-v6": ^2.1.0
-    "@aws-cdk/cloud-assembly-schema": ^38.0.1
+    "@aws-cdk/cloud-assembly-schema": ^48.6.0
     "@balena/dockerignore": ^1.0.2
     case: 1.6.3
-    fs-extra: ^11.2.0
+    fs-extra: ^11.3.1
     ignore: ^5.3.2
-    jsonschema: ^1.4.1
+    jsonschema: ^1.5.0
     mime-types: ^2.1.35
     minimatch: ^3.1.2
     punycode: ^2.3.1
-    semver: ^7.6.3
-    table: ^6.8.2
+    semver: ^7.7.2
+    table: ^6.9.0
     yaml: 1.10.2
   peerDependencies:
     constructs: ^10.0.0
-  checksum: 3a06872a995bcae0ed7f9e0c6a75de04174ce8952a71dd42100b4aaae0fd599ea0c53539a36c73c77726bcbe1e50a75b0463468ae034c392ea90496e232a5115
+  checksum: fb554452fc9a739ff538a00e20f63f6df5635edd651b3d2487d15230db5338e1f733fb4ba15933710a904f27fbcee0a7d737110d081b38c8076030a2df7a0153
   languageName: node
   linkType: hard
 
-"aws-cdk@npm:^2.172.0":
-  version: 2.172.0
-  resolution: "aws-cdk@npm:2.172.0"
+"aws-cdk@npm:^2.1029.3":
+  version: 2.1029.3
+  resolution: "aws-cdk@npm:2.1029.3"
   dependencies:
     fsevents: 2.3.2
   dependenciesMeta:
@@ -1435,7 +1427,7 @@ __metadata:
       optional: true
   bin:
     cdk: bin/cdk
-  checksum: ca735b172146c39a037a34d9c35190d7d42f4fdcee19254c1ddfc090e0f1bf07a9bd156a985459b545c78040d63fe6a95678e5ea56e336dc23a1ee1955b57e05
+  checksum: a4beddef720add07440fd4efd050662953c79baa75c6a096014922884f34b254eb94fc082c93b3f1819969d1367303ac399fed59adc481acaa023e8886ae290f
   languageName: node
   linkType: hard
 
@@ -1604,19 +1596,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dotenv-flow@npm:^3.3.0":
-  version: 3.3.0
-  resolution: "dotenv-flow@npm:3.3.0"
+"dotenv-flow@npm:^4.1.0":
+  version: 4.1.0
+  resolution: "dotenv-flow@npm:4.1.0"
   dependencies:
-    dotenv: ^8.6.0
-  checksum: da6c10ca6e7af4ed528ea33197f74362c26de653ecf7a5974ee71365799b7d065b48fda44b450b4cf70a932fee45c598f387e2f32e0892a0f1bbb1b1ea1a6fba
+    dotenv: ^16.0.0
+  checksum: c63d89c92eaa39f67529f77c9101882ea020ef97750b52ef1c085b528fab1bc3dab87571edf14e850e56c758e3c4bb3ffa5cb3e0f573cd9ffef35b99fedcd099
   languageName: node
   linkType: hard
 
-"dotenv@npm:^8.6.0":
-  version: 8.6.0
-  resolution: "dotenv@npm:8.6.0"
-  checksum: 38e902c80b0666ab59e9310a3d24ed237029a7ce34d976796349765ac96b8d769f6df19090f1f471b77a25ca391971efde8a1ea63bb83111bd8bec8e5cc9b2cd
+"dotenv@npm:^16.0.0":
+  version: 16.6.1
+  resolution: "dotenv@npm:16.6.1"
+  checksum: e8bd63c9a37f57934f7938a9cf35de698097fadf980cb6edb61d33b3e424ceccfe4d10f37130b904a973b9038627c2646a3365a904b4406514ea94d7f1816b69
   languageName: node
   linkType: hard
 
@@ -1751,14 +1743,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fs-extra@npm:^11.2.0":
-  version: 11.2.0
-  resolution: "fs-extra@npm:11.2.0"
+"fs-extra@npm:^11.3.1":
+  version: 11.3.2
+  resolution: "fs-extra@npm:11.3.2"
   dependencies:
     graceful-fs: ^4.2.0
     jsonfile: ^6.0.1
     universalify: ^2.0.0
-  checksum: b12e42fa40ba47104202f57b8480dd098aa931c2724565e5e70779ab87605665594e76ee5fb00545f772ab9ace167fe06d2ab009c416dc8c842c5ae6df7aa7e8
+  checksum: 24a7a6e09668add7f74bf6884086b860ce39c7883d94f564623d4ca5c904ff9e5e33fa6333bd3efbf3528333cdedf974e49fa0723e9debf952f0882e6553d81e
   languageName: node
   linkType: hard
 
@@ -1993,7 +1985,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jsonschema@npm:^1.4.1":
+"jsonschema@npm:^1.5.0":
+  version: 1.5.0
+  resolution: "jsonschema@npm:1.5.0"
+  checksum: 170b9c375967bc135f4d029fedc31f5686f2c3bb07e7472cebddbb907b5369bf75a1a50287d6af9c31f61c76fe0b7786e78044c188aaddd329b77d856475e6db
+  languageName: node
+  linkType: hard
+
+"jsonschema@npm:~1.4.1":
   version: 1.4.1
   resolution: "jsonschema@npm:1.4.1"
   checksum: 1ef02a6cd9bc32241ec86bbf1300bdbc3b5f2d8df6eb795517cf7d1cd9909e7beba1e54fdf73990fd66be98a182bda9add9607296b0cb00b1348212988e424b2
@@ -2068,14 +2067,14 @@ __metadata:
   resolution: "miniature-eureka@workspace:."
   dependencies:
     "@aws-sdk/client-route-53": ^3.699.0
-    "@types/aws-lambda": ^8.10.146
+    "@types/aws-lambda": ^8.10.152
     "@types/dotenv-flow": ^3.3.3
     "@types/node": ^22.10.1
-    aws-cdk: ^2.172.0
-    aws-cdk-lib: ^2.172.0
+    aws-cdk: ^2.1029.3
+    aws-cdk-lib: ^2.218.0
     cdk-iam-floyd: ^0.658.0
     constructs: ^10.4.2
-    dotenv-flow: ^3.3.0
+    dotenv-flow: ^4.1.0
     esbuild: ^0.24.0
     prettier: ^3.4.2
     typescript: ^5.7.2
@@ -2383,12 +2382,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"semver@npm:^7.6.3":
-  version: 7.6.3
-  resolution: "semver@npm:7.6.3"
+"semver@npm:^7.7.2":
+  version: 7.7.2
+  resolution: "semver@npm:7.7.2"
   bin:
     semver: bin/semver.js
-  checksum: 4110ec5d015c9438f322257b1c51fe30276e5f766a3f64c09edd1d7ea7118ecbc3f379f3b69032bacf13116dc7abc4ad8ce0d7e2bd642e26b0d271b56b61a7d8
+  checksum: dd94ba8f1cbc903d8eeb4dd8bf19f46b3deb14262b6717d0de3c804b594058ae785ef2e4b46c5c3b58733c99c83339068203002f9e37cfe44f7e2cc5e3d2f621
   languageName: node
   linkType: hard
 
@@ -2490,7 +2489,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"table@npm:^6.8.2":
+"table@npm:^6.9.0":
   version: 6.9.0
   resolution: "table@npm:6.9.0"
   dependencies:
