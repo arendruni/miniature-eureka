@@ -11,30 +11,32 @@ export const handler = async (
   try {
     const sourceIp = event.requestContext.http.sourceIp;
 
-    const records = await r53Client.send(
-      new r53.ListResourceRecordSetsCommand({ HostedZoneId: hostedZoneId }),
-    );
+    if (recordName && hostedZoneId) {
+      const records = await r53Client.send(
+        new r53.ListResourceRecordSetsCommand({ HostedZoneId: hostedZoneId }),
+      );
 
-    const record = records.ResourceRecordSets?.find(
-      ({ Name }) => Name === `${recordName}.`,
-    );
+      const record = records.ResourceRecordSets?.find(
+        ({ Name }) => Name === `${recordName}.`,
+      );
 
-    if (!record) {
-      throw { message: "record not found", error: records };
-    } else if (!record.ResourceRecords) {
-      throw {
-        message: "record.ResourceRecords are undefined",
-        error: record,
-      };
-    }
+      if (!record) {
+        throw { message: "record not found", error: records };
+      } else if (!record.ResourceRecords) {
+        throw {
+          message: "record.ResourceRecords are undefined",
+          error: record,
+        };
+      }
 
-    if (!record.ResourceRecords.some(({ Value }) => Value === sourceIp)) {
-      console.log("IP has changed");
+      if (!record.ResourceRecords.some(({ Value }) => Value === sourceIp)) {
+        console.log("IP has changed");
 
-      const response = await updateRecord(sourceIp);
-      console.log(response);
-    } else {
-      console.log("IP has not changed", sourceIp, record.ResourceRecords);
+        const response = await updateRecord(sourceIp);
+        console.log(response);
+      } else {
+        console.log("IP has not changed", sourceIp, record.ResourceRecords);
+      }
     }
 
     return {
