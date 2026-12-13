@@ -21,7 +21,7 @@ An AWS CDK stack that deploys a **heartbeat canary**. A scheduled client repeate
 
 ## Prerequisites
 
-- Node.js 22+
+- Node.js 24+
 - Yarn 3 (Berry)
 
 ## Configuration

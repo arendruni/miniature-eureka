@@ -83,7 +83,7 @@ export class EurekaStack extends Stack {
     // create lambda that will receive sns messages and send it via telegram
     const telegramFn = new lambda.NodejsFunction(this, "telegram_function", {
       timeout: Duration.seconds(30),
-      runtime: lambda2.Runtime.NODEJS_22_X,
+      runtime: lambda2.Runtime.NODEJS_24_X,
       logGroup: new logs.LogGroup(this, "telegram_function_log_group", {
         retention: logs.RetentionDays.FIVE_DAYS,
       }),
@@ -104,7 +104,7 @@ export class EurekaStack extends Stack {
     // create lambda function
     const fn = new lambda.NodejsFunction(this, "healthcheck_function", {
       timeout: Duration.seconds(30),
-      runtime: lambda2.Runtime.NODEJS_22_X,
+      runtime: lambda2.Runtime.NODEJS_24_X,
       logGroup: new logs.LogGroup(this, "healthcheck_function_log_group", {
         retention: logs.RetentionDays.FIVE_DAYS,
       }),
