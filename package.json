@@ -2,22 +2,22 @@
   "name": "miniature-eureka",
   "packageManager": "yarn@3.8.7",
   "scripts": {
-    "cdk": "rm -fr cdk.out/asset.* && cdk"
+    "cdk": "rm -fr cdk.out/asset.* ; cdk"
   },
   "devDependencies": {
-    "@types/aws-lambda": "^8.10.159",
-    "@types/dotenv-flow": "^3.3.3",
-    "@types/node": "^22.19.3",
-    "aws-cdk": "^2.1100.1",
-    "esbuild": "^0.24.2",
-    "prettier": "^3.7.4",
-    "typescript": "^5.9.3"
+    "@types/aws-lambda": "^8.10.165",
+    "@types/node": "^24",
+    "aws-cdk": "^2.1150.0",
+    "esbuild": "^0.28.2",
+    "prettier": "^3.10.2",
+    "tsx": "^4.23.16",
+    "typescript": "^5"
   },
   "dependencies": {
-    "@aws-sdk/client-route-53": "^3.958.0",
-    "aws-cdk-lib": "^2.233.0",
-    "cdk-iam-floyd": "^0.737.0",
-    "constructs": "^10.4.4",
+    "@aws-sdk/client-route-53": "^3.1189.0",
+    "aws-cdk-lib": "^2.279.0",
+    "cdk-iam-floyd": "^0.857.0",
+    "constructs": "^10.8.1",
     "dotenv-flow": "^4.1.0"
   }
 }
